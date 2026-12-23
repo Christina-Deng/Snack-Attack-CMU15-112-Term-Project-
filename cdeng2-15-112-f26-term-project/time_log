@@ -1,0 +1,40 @@
+###############################################
+Total Time: 990 minutes
+###############################################
+
+###############################################
+Date: 27-Nov
+Start Time: 9:30pm
+End Time: 10:30pm
+Duration; 60 minutes
+Description: Ideation about the project. Determine to accomplish which project idea and have an idea about how to accomplish the main features.
+###############################################
+Date: 28-Nov
+Start Time: 13:30pm
+End Time: 17:00pm
+Duration; 210 minutes
+Description: Created hand-drawn backgrounds for the Home, Rules/Food Reveal, and Classroom screens and imported them into CMU Graphics. Implemented the four-screen navigation framework, integrated background images, created reusable seat-drawing functions, adjusted seat positions and dimensions, debugged RGB color errors, and organized the game's color palette.
+###############################################
+Date: 29-Nov
+Start Time: 10:30am
+End Time: 15:30pm
+Duration; 300 minutes
+Description:Developed core gameplay mechanics using OOP, including two-player keyboard controls, eating/studying states, hamburger progress tracking, CPS-based noise detection, and dynamic progress bars and seat colors. Tested and debugged the implemented features.
+###############################################
+Date: 02-Dec
+Start Time: 22:30pm
+End Time: 23:30pm
+Duration; 60 minutes
+Description: Implemented teacher vision detection, catching mechanics, and win/loss conditions.
+###############################################
+Date: 03-Dec
+Start Time: 11:30am
+End Time: 15:00pm
+Duration; 210 minutes
+Description: Added restart functionality and teacher inspection countdown animation. Added randomized foods with different click requirements and noise multipliers. Fixed noise calculation and charging bugs.Implemented paper airplane charging, launching, and flight animation. Completed debugging, game mechanics, and airplane rendering.
+###############################################
+Date: 03-Dec
+Start Time: 16:30am
+End Time: 19:00pm
+Duration; 150 minutes
+Description: Draw and polish UI of the game. Debugged minor problems.

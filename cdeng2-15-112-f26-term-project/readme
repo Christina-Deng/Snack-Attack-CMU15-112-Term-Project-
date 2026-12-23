@@ -1,0 +1,41 @@
+Place your readme file here
+
+###############################################
+Features List
+###############################################
+
+1. Two-Player Classroom Game
+A local two-player game where students secretly eat snacks during class.
+Player 1: A to eat, S to study, hold D for a paper airplane.
+Player 2: J to eat, K to study, hold L for a paper airplane.
+The first player to finish their food wins. If a player gets caught by the teacher, the opponent wins.
+
+2. Teacher‘s Detection
+The teacher has a rotating 60-degree vision cone and randomly changes rotation direction and speed.
+Noise made by eating attracts the teacherto turn toward suspicious students and investigates them.
+The teacher has different visual states and an inspection countdown animation.
+
+3. Randomized Food System
+Each player randomly receives a Hamburger, Chips, or Turkey. Different foods require different numbers of clicks and produce different amounts of noise. The food image gradually shrinks as the player eats.
+
+4. Paper Airplane Distraction
+Players can hold their airplane key for two seconds to charge an attack. Releasing the key after charging launches an airplane toward the opponent. When the airplane lands, the teacher would be distracted, turnning toward the targeted student.
+
+5. Graphics and Game Screens
+Cute character animations for studying and eating.
+Food progress, noise, and airplane charging bars.
+
+###############################################
+Grading Shortcuts
+###############################################
+
+Place your grading shortcuts here.
+
+I personally appologize for no shortcuts here since all major features can be accessed quickly through normal gameplay.
+
+To test the features:
+Press A or J repeatedly to increase noise and trigger teacher inspection.
+Hold D or L for 2 seconds, then release to launch a paper airplane.
+Press S or K to switch to studying and avoid getting caught.
+Continue eating to reach the win condition, or get caught to trigger the Result screen.
+Use Play Again to restart with newly randomized foods.
